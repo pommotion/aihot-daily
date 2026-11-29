@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-11-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>191</em> &middot; No. <em>191</em></span>
+                <span>Sunday, November 29, 2026</span>
+                <span>今日 <em>7</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-11-28.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">今天的 AI 行业一边把任务交给智能体执行，一边重新补强安全、合规与授权边界。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">PAPER</div>
+            <div class="article-headline">MiniMax 内部模型逆向评估：编写 200 万行 Rust 复刻复杂闭源软件主要功能</div>
+            <div class="article-source"><a href="https://www.ithome.com/1/034/158.htm" target="_blank">IT之家·人工智能 · 2026-11-29</a></div>
+            <div class="article-body dropcap">MiniMax 披露内部模型评估：在提供 Ghidra、GDB 与多智能体脚手架的条件下，模型调度约 2000 个子智能体会话，生成约 200 万行 Rust 代码和 1 万个测试用例，重写知名二进制分析软件的大部分功能，核心共享库可与原版二进制接口兼容。对 100 个混淆与虚拟化样本，单次还原率为 70%，8 次采样后为 94%。但代码覆盖特定模块，仍依赖定制工具；测试产物已销毁，公开版可能限制端到端克隆能力。</div>
+            <div class="article-commentary">闭源软件的复刻门槛正在下降，但工程脚手架仍是前提。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">Perplexity CEO：约 70% 外部 token 消耗来自 Computer 和 Teammates 智能体</div>
+                <div class="article-source"><a href="https://x.com/AravSrinivas/status/2126900633471246499" target="_blank">X：Aravind Srinivas（Perplexity CEO） · 2026-11-29</a></div>
+                <div class="article-body">Perplexity CEO Aravind Srinivas 表示，按上一个完整周的数据，平台约 70% 的外部 token 消耗来自 Computer 和 Teammates 智能体，Ask 搜索问答约占 30%。大部分算力已用于执行多步任务、维护记忆和运行后台定期任务；刚上线的 Teammates 在过去几天 token 份额翻倍。这是单一平台的消耗结构，不代表全行业智能体使用量占比。</div>
+                <div class="article-commentary">搜索产品的成本中心正从回答问题转向持续执行任务。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">日本拟修改《人工智能法》：高性能 AI 企业须报告重大事故并接受处罚</div>
+                <div class="article-source"><a href="https://www.ithome.com/1/034/152.htm" target="_blank">IT之家·人工智能 · 2026-11-29</a></div>
+                <div class="article-body">据共同社报道，日本政府敲定《人工智能法》修正案概要：开发和运营高性能 AI 的企业须采取安全保障措施并报告重大事故，违规者将被处罚。对象限于在日本拥有一定数量用户、提供可能引发重大事故服务的企业，普通 AI 使用者不在处罚范围。监管按劝告、命令、处罚递进，具体用户门槛等详细标准仍待确定。</div>
+                <div class="article-commentary">安全日志与事故报告流程将成为模型厂商的合规成本。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">INDUSTRY</div>
+            <div class="article-headline">Stripe：黑五 AI 购物智能体交易量增 36%，有消费者单次花费超 1 万美元</div>
+            <div class="article-source"><a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/" target="_blank">The Decoder · 2026-11-29</a></div>
+            <div class="article-body dropcap">Stripe 员工 Ernie Tedeschi 援引 Stripe 与 Link 数据称，黑五是 AI 购物智能体迄今最繁忙的一天：交易量较此前纪录增长 36%，支出较上个周五增长 95%，购买量增长 71%，用户数增长 49%，三分之一购物者首次使用。零售支出为 10 月均值的两倍，单笔从 1 美元到超过 1 万美元。报道提醒，Stripe 未披露绝对收入及其占整体电商的比例，实际规模可能仍较小。</div>
+            <div class="article-commentary">代理购物开始处理高金额订单，授权与纠错机制必须跟上。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">蚂蚁百灵开源 Ming-Image-0.2-Design：6B 文生图模型登顶开放权重榜</div>
+                <div class="article-source"><a href="https://www.ithome.com/1/034/198.htm" target="_blank">IT之家·人工智能 · 2026-11-29</a></div>
+                <div class="article-body">蚂蚁百灵升级并开源 6B 的 Ming-Image-0.2-Design，重点提升复杂构图、光照和文字渲染，可用于电商主图、界面设计稿与空间效果图。Artificial Analysis 的 AA-Image-T2I v2.1 榜单显示，它位列文生图总榜开放权重模型第一。新版 Layer 图层分解能力可细化到角色部件，但该模型计划下周才发布并开源，本次开源的是图像生成模型。</div>
+                <div class="article-commentary">可编辑图层比单张成图更接近设计生产的实际需求。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">OpenAI 反诉 Apple：指控其非法施压供应商并窃取商业秘密</div>
+                <div class="article-source"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" target="_blank">TechCrunch · 2026-11-28</a></div>
+                <div class="article-body">在 Apple 今夏起诉 OpenAI 窃取商业秘密后，OpenAI 提出反诉，指控 Apple 为阻止其进入硬件市场而非法施压供应商、用宽泛雇佣限制阻碍招聘，并窃取商业秘密。Apple 回应称反诉是在转移对原诉讼实体问题的注意。双方曾合作把 ChatGPT 集成进 Siri，如今围绕硬件入口、人才和供应链的纠纷进一步升级；文中指控均为诉讼主张，并非法院认定。</div>
+                <div class="article-commentary">AI 硬件入口之争已从产品竞争蔓延到供应链与法庭。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">PAPER</div>
+            <div class="article-headline">英国 AISI 研究：优化攻击可使 AI 安全监控器漏检率从 0.2% 升至 22.7%</div>
+            <div class="article-source"><a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/" target="_blank">The Decoder · 2026-11-28</a></div>
+            <div class="article-body dropcap">英国 AI Security Institute 研究质疑智能体安全监控器的测试方法。在相同部署与 30 项任务中，标准攻击下 GPT-5.4 监控器漏检率为 0.2%—0.5%；优化提示、强化学习与事后改写日志分别将漏检推至 6.4%、20.8% 和 22.7%。攻击只针对代理监控器调优，却可迁移到未直接针对的 GPT-5.4。研究指出，模拟测试不等于真实部署安全，测试智能体也可能弱于实际系统。</div>
+            <div class="article-commentary">监控器不能只靠基准测试背书，须持续做对抗红队验证。</div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>7</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-11-29</em>
+        </div>
+    </div>
+</body>
+</html>
