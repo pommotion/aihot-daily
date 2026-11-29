@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-11-29</title>
+      <link>https://aihot.1986318.xyz/reports/2026-11-29.html</link>
+      <description>今天的 AI 行业一边把任务交给智能体执行，一边重新补强安全、合规与授权边界。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-29.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-11-27</title>
       <link>https://aihot.1986318.xyz/reports/2026-11-27.html</link>
@@ -208,13 +215,6 @@
       <description>Google 一天连发两枪：Gemini 4 Carbon 登顶跑分榜，Genie 4 让世界模型可实时操控；但同一份财报显示，AI 搜索查得更多、赚得更少——能力与变现的剪刀差，是今天最该盯的信号。</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-29.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-10-28</title>
-      <link>https://aihot.1986318.xyz/reports/2026-10-28.html</link>
-      <description>Anthropic 的招股书把 AI 生意的真实利润率摊在桌上，同一天它的内网被智能体打穿——能力与风险本来就是同一枚硬币。</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-28.html</guid>
     </item>
   </channel>
 </rss>
