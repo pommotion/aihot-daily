@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-12-01</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>192</em> &middot; No. <em>192</em></span>
+                <span>Tuesday, December 1, 2026</span>
+                <span>今日 <em>8</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-11-30.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">今天最响的不是新模型，是两家最前沿的实验室隔几小时先后开口：该给智能增长速度踩刹车了；同时国产算力与编程工具各自完成一次换挡。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">OPINION</div>
+            <div class="article-headline">Dario Amodei 提出五项前沿 AI 立法原则，披露 Anthropic 已自愿延迟预训练</div>
+            <div class="article-source"><a href="https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank">Dario Amodei · Blog · 2026-11-30</a></div>
+            <div class="article-body dropcap">《We Must Pace the Frontier, Part 2》提出五项立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防完全 RSI 的速度限制、按能力门槛限速。文中披露 Anthropic 已自愿延迟预训练并设 RSI 等待期。</div>
+            <div class="article-commentary">先给自家训练管线拴闸再谈立法，比单纯喊话有说服力。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">OpenAI 奥尔特曼与布罗克曼同日呼吁为超级智能设动态上限</div>
+                <div class="article-source"><a href="https://www.ithome.com/1/034/759.htm" target="_blank">IT之家·人工智能 · 2026-11-30</a></div>
+                <div class="article-body">Amodei 方案公布数小时后，Altman 与 Brockman 发布基调相近的博客，提议给超级智能设动态智能上限，要求企业按能力阈值证明安全保障。报道对比两家差异：困惑度指标的局限与暂停训练的性质。</div>
+                <div class="article-commentary">跑得最快的也开始谈限速，竞赛计分板从算力转向合规。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">PAPER</div>
+                <div class="article-headline col-headline">Google 用 Gemini 4 求解 3D Hadwiger 覆盖猜想，最优上界从 14 降到 8</div>
+                <div class="article-source"><a href="https://x.com/rohanpaul_ai/status/2127574901578207365" target="_blank">X：Rohan Paul · 2026-12-01</a></div>
+                <div class="article-body">Google Research 宣布 3D Hadwiger 覆盖猜想解决：8 个更小副本足以覆盖任意 3D 凸体，此前上界为 14。该问题自 1957 年开放，证明由 Gemini 4 求解器参与产出并通过 Lean 形式化验证。</div>
+                <div class="article-commentary">关键不是算得快，而是结论能过 Lean 验证。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">PRODUCTS</div>
+            <div class="article-headline">DeepSeek 开源 DeepInfer：华为昇腾上的生产级推理代码</div>
+            <div class="article-source"><a href="https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg" target="_blank">公众号：DeepSeek（深度求索） · 2026-12-01</a></div>
+            <div class="article-body dropcap">深度求索开源 DeepInfer，即模型在昇腾平台的生产级推理实现，优化了核心算子、通信与内存管理、推理流程与任务调度，已承接 DeepSeek V4.1 Flash 大规模线上流量，并附真实环境运行数据。</div>
+            <div class="article-commentary">给的是生产代码与真实线上指标，国产卡部署终于有可对照答案。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Cursor 并入 Grok Build：xAI 统一编程产品品牌</div>
+                <div class="article-source"><a href="https://grok.com/news/cursor-is-now-grok-build" target="_blank">Grok：News · 2026-11-30</a></div>
+                <div class="article-body">官方把 Cursor 的 AI 编程产品统一到 Grok Build：Cursor 成为桌面应用，TUI 作为配套终端产品，内置 Cursor 的 agent harness 并支持第三方模型。背景为 8 月收购完成、团队合并，官方同时交代 Agents Window 重写细节。</div>
+                <div class="article-commentary">改的是名字，动的是团队与模型路由，现有工作流要重核。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">字节上线全模态音频模型 Seed Audio 1.5：一次生成 6 分钟对白音效配乐</div>
+                <div class="article-source"><a href="https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ" target="_blank">公众号：数字生命卡兹克 · 2026-12-01</a></div>
+                <div class="article-body">Seed Audio 1.5 支持视频、音频、图片、文字多模态输入，一次可生成最长 6 分钟、对白音效配乐一体的音频并原生分轨。作者称其为音频领域的 Seedance，实测视频翻译、参考配音、音频分离三大玩法，附提示词模板与限制。</div>
+                <div class="article-commentary">原生分轨加一次成片，省掉剪辑里最耗时的音效对拍。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE</div>
+                <div class="article-source"><a href="https://x.com/StepFun_ai/status/2127593712020799889" target="_blank">X：阶跃星辰 StepFun · 2026-12-01</a></div>
+                <div class="article-body">StepFun 正式发布 Step 5，600B 参数 Sparse MoE 架构，主打智能体与日常生产力，早期以 HungerG 代号内测。官方给出与 Preview 版的多项基准对比与效率数据，覆盖编码与智能体任务。</div>
+                <div class="article-commentary">稀疏激活押的是推理成本，真考场是智能体长任务稳不稳。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Claude projects 在 Team 与 Enterprise 套餐开放 beta</div>
+                <div class="article-source"><a href="https://claude.com/blog/claude-projects-beta-on-team-and-enterprise" target="_blank">Claude：Blog · 2026-11-30</a></div>
+                <div class="article-body">Anthropic 把重新设计的 projects 以 beta 带给 Team 和 Enterprise：每个项目一个 coordinator 主对话，Claude 将请求拆到独立线程并行执行，云端线程可借项目记忆在关机后续跑。旧项目改名 classic projects，升级可选、仅创建者可操作。</div>
+                <div class="article-commentary">协调者加并行线程，Claude 从对话框变成能派活的任务台。</div>
+            </div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>8</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-12-01</em>
+        </div>
+    </div>
+</body>
+</html>
