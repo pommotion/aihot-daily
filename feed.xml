@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-01</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-01.html</link>
+      <description>今天最响的不是新模型，是两家最前沿的实验室隔几小时先后开口：该给智能增长速度踩刹车了；同时国产算力与编程工具各自完成一次换挡。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-01.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-11-29</title>
       <link>https://aihot.1986318.xyz/reports/2026-11-29.html</link>
@@ -208,13 +215,6 @@
       <description>今天的能力和账单同时冲刺：开源模型一千美元算力攻破六个浏览器版本，而搜索巨头单日蒸发五千亿——AI 的账单开始由别人支付。</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-30.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-10-29</title>
-      <link>https://aihot.1986318.xyz/reports/2026-10-29.html</link>
-      <description>Google 一天连发两枪：Gemini 4 Carbon 登顶跑分榜，Genie 4 让世界模型可实时操控；但同一份财报显示，AI 搜索查得更多、赚得更少——能力与变现的剪刀差，是今天最该盯的信号。</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-29.html</guid>
     </item>
   </channel>
 </rss>
