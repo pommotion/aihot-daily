@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-02</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-02.html</link>
+      <description>今天两条主线：钱——OpenAI 烧钱预测上调 80%；硬实力——Amazon Ergo 一天内被 vLLM 与 SGLang 双栈接住，开放权重追到闭源中档。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-02.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-01</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-01.html</link>
@@ -208,13 +215,6 @@
       <description>今天的 AI 圈只剩一个共同主题：钱开始不够用了——基建靠债、估值靠信仰，而应用侧还得自己扛住安全风险。</description>
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-31.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-10-30</title>
-      <link>https://aihot.1986318.xyz/reports/2026-10-30.html</link>
-      <description>今天的能力和账单同时冲刺：开源模型一千美元算力攻破六个浏览器版本，而搜索巨头单日蒸发五千亿——AI 的账单开始由别人支付。</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-10-30.html</guid>
     </item>
   </channel>
 </rss>
