@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-04</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-04.html</link>
+      <description>今天的主线是「能力往前冲、账单和监管从后面拽」：MiniMax M4 与 Qwen4-35B-A3B 同时把大参数和本地可跑两条路推到新位置，另一头 OpenAI 的年化收入比自己季度预测低了近两成，黄仁勋在参议院被问了三小时，国内第一起 AI 涉黄案改判加重了「传播」这一环。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-04.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-03</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-03.html</link>
@@ -208,13 +215,6 @@
       <description>今天的关键词是「露底」：SemiAnalysis 的 GDPx 基准让最好的通用智能体只拿到 12%，能力天花板第一次被量化；同一天 OpenAI 开始把数据中心改名为「AI 算力园区」备战选举后的政治战，沙特阿美则用 26 亿美元直接下场买算力——技术、资本与政治三本账同时翻开。</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-02.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-01</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-01.html</link>
-      <description>今天的关键词是「结算」：OpenAI 把聊天和编码并成一张账单，巨头把三万亿美元押进机房，欧盟用法案逼出文本水印；Agent 终于开始接手真实活计，安全账单也在同步送达。</description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-01.html</guid>
     </item>
   </channel>
 </rss>
