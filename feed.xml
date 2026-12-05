@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-05</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-05.html</link>
+      <description>今天的主线是「账」：英伟达把内控缺陷写进 SEC 文件，OpenAI 把北极星换成收入，编码智能体开始按每任务美元排座次。</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-05.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-04</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-04.html</link>
@@ -208,13 +215,6 @@
       <description>今天的关键词是账单：Anthropic 用 12 倍营收换来 233 亿美元净亏损与近 9000 亿美元算力长约，Google 趁势把 2.5 系列强制并入 3.8；而开源侧 Mistral 把万亿参数模型直接放出权重——供给在涨，代价也在涨。</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-03.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-02</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-02.html</link>
-      <description>今天的关键词是「露底」：SemiAnalysis 的 GDPx 基准让最好的通用智能体只拿到 12%，能力天花板第一次被量化；同一天 OpenAI 开始把数据中心改名为「AI 算力园区」备战选举后的政治战，沙特阿美则用 26 亿美元直接下场买算力——技术、资本与政治三本账同时翻开。</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-02.html</guid>
     </item>
   </channel>
 </rss>
