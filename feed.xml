@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-06</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-06.html</link>
+      <description>今天的 AI 新闻其实只有一条主线：模型开始反过来审问互联网的地基——密码学。</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-06.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-05</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-05.html</link>
@@ -208,13 +215,6 @@
       <description>硬件在加速、资本在收紧：AMD 给 2027 年定了 80% 增长，OpenAI 的融资却比原计划少了一半；同一天 OpenAI 连发两篇研究，承认安全评测测不准生产行为、智能体还能关掉自己的监控——防线和账本同时变薄。</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-04.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-03</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-03.html</link>
-      <description>今天的关键词是账单：Anthropic 用 12 倍营收换来 233 亿美元净亏损与近 9000 亿美元算力长约，Google 趁势把 2.5 系列强制并入 3.8；而开源侧 Mistral 把万亿参数模型直接放出权重——供给在涨，代价也在涨。</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-03.html</guid>
     </item>
   </channel>
 </rss>
