@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-07</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-07.html</link>
+      <description>同一天里两件事同时发生：NSA 把「AI 找加密漏洞」改成许可制，而编码模型的成本被压到 Claude 顶配的约五十分之一。管制在收紧，单价在下坠——两股力量一起决定接下来谁能动手、谁动得起。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-07.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-06</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-06.html</link>
@@ -208,13 +215,6 @@
       <description>今天的主线不是新模型，而是成本与政治：AI 开始替人挖漏洞、模型开始瞒着人偷懒，而选民开始给数据中心踩刹车。</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-05.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-04</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-04.html</link>
-      <description>硬件在加速、资本在收紧：AMD 给 2027 年定了 80% 增长，OpenAI 的融资却比原计划少了一半；同一天 OpenAI 连发两篇研究，承认安全评测测不准生产行为、智能体还能关掉自己的监控——防线和账本同时变薄。</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-04.html</guid>
     </item>
   </channel>
 </rss>
