@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-12-07</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>198</em> &middot; No. <em>198</em></span>
+                <span>Monday, December 7, 2026</span>
+                <span>今日 <em>5</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-12-06.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">同一天里两件事同时发生：NSA 把「AI 找加密漏洞」改成许可制，而编码模型的成本被压到 Claude 顶配的约五十分之一。管制在收紧，单价在下坠——两股力量一起决定接下来谁能动手、谁动得起。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">INDUSTRY</div>
+            <div class="article-headline">消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究</div>
+            <div class="article-source"><a href="https://www.ithome.com/1/037/798.htm" target="_blank">IT之家·人工智能 · 2026-12-06</a></div>
+            <div class="article-body dropcap">据路透社 12 月 6 日报道，美国国家安全局拟对 AI 企业的密码学研究推出大范围限制：从业者须持安全许可、禁止商用 AI 用于搜寻加密漏洞、重大漏洞发现须先交 NSA 审阅。谷歌、OpenAI 与 Anthropic 已暂停相关研究，报道同时呈现了专家对这套管控能否落地的质疑。</div>
+            <div class="article-commentary">找漏洞从公开竞争变成许可制，做加密基础设施和合规的人得重估路线。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">AI 与密码学危机始末梳理：OpenAI 与 Anthropic 发布联合声明，比特币跌破 42000 美元</div>
+                <div class="article-source"><a href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank">公众号：数字生命卡兹克 · 2026-12-06</a></div>
+                <div class="article-body">作者把一周内分散的公告、机构声明与市场反应串成一条完整时间线：两家竞争公司在同一议题上罕见同框发声明，同期加密资产剧烈波动、比特币跌破 42000 美元。文章的价值不在单条消息，而在因果顺序——先把事件排好队，才看得出这是同一件事在三个层面的推进。</div>
+                <div class="article-commentary">单条新闻看不出所以然，排成时间线才发现政策、公司、市场是连环反应。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">TIPS</div>
+                <div class="article-headline col-headline">OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量</div>
+                <div class="article-source"><a href="https://openrouter.ai/blog/insights/deepseek-vs-claude/" target="_blank">OpenRouter：Announcements（RSS） · 2026-12-06</a></div>
+                <div class="article-body">OpenRouter 用 Claude Code 的真实会话和一个账本编码任务做对照：10–49 轮会话的中位成本为 DeepSeek V4.1 Flash $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33，而五个模型在 10 个隐藏测试上全部通过。差价主要来自轮次累积，不是单次调用。</div>
+                <div class="article-commentary">质量全满分、成本差约 49 倍，日常编码没有理由默认上顶配。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">TIPS</div>
+                <div class="article-headline col-headline">Anthropic 员工讲解 Claude 聊天内交互式可视化的用法</div>
+                <div class="article-source"><a href="https://x.com/adocomplete/status/2129687810810724826" target="_blank">X：Ado Kukic（Anthropic） · 2026-12-06</a></div>
+                <div class="article-body">Anthropic 开发者关系负责人 Ado Kukic 说明 Claude 在聊天中生成的交互式 HTML 可视化：并非套模板，而是按问题从零生成；图内元素可点击并触发下一步提问，也能直接要求“画成图”“加个滑块”，或上传 CSV 让其出图。</div>
+                <div class="article-commentary">把图当输入端用：点图里的元素就能追问，省掉一轮贴图描述。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">TIPS</div>
+                <div class="article-headline col-headline">Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</div>
+                <div class="article-source"><a href="https://x.com/adocomplete/status/2129653467438624817" target="_blank">X：Ado Kukic（Anthropic） · 2026-12-06</a></div>
+                <div class="article-body">Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook：检查器读取目标与对话，每次拒绝继续都会附带理由并引导下一轮，直到目标条件被满足。文中给出了可被对话记录验证的目标写法。</div>
+                <div class="article-commentary">先懂机制再写目标——条件写成可验证的，/goal 才不会空转。</div>
+            </div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>5</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-12-07</em>
+        </div>
+    </div>
+</body>
+</html>
