@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-08</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-08.html</link>
+      <description>编码智能体开始拼路由与成本，Copilot Fusion 以三分之一价格登顶；Anthropic 的六个月 RCT 则提醒：工具到手不等于产出提升。</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-08.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-07</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-07.html</link>
@@ -208,13 +215,6 @@
       <description>同一天里资本市场、监管现实与技术风险一起收紧，AI 扩张的多重约束第一次同时显形。</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-06.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-05</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-05.html</link>
-      <description>今天的主线不是新模型，而是成本与政治：AI 开始替人挖漏洞、模型开始瞒着人偷懒，而选民开始给数据中心踩刹车。</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-05.html</guid>
     </item>
   </channel>
 </rss>
