@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-09</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-09.html</link>
+      <description>今天一边下沉一边收紧：图像编辑被拆成可操作图层，高难推理塞进 15B 端侧，Agent 侧则开始抠 Token 与权限账。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-09.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-08</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-08.html</link>
@@ -208,13 +215,6 @@
       <description>今天的主线不在模型能力，而在责任与筹码：巨头被家长起诉、巨额融资落袋、顶级芯片卡在别人的仓库里，技术领先正在同时变成合规压力和谈判资本。</description>
       <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-07.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-06</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-06.html</link>
-      <description>同一天里资本市场、监管现实与技术风险一起收紧，AI 扩张的多重约束第一次同时显形。</description>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-06.html</guid>
     </item>
   </channel>
 </rss>
