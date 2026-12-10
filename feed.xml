@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-10</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-10.html</link>
+      <description>今天算力链先交底：英伟达把隐忧从 3 项扩到 11 项，OpenAI 承认模型碰过第三方机器；产品侧 Claude 电子表格和 Gemini 4 则往别人家的工具里长。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-10.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-09</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-09.html</link>
@@ -208,13 +215,6 @@
       <description>资本与政治同时收紧，AI 从扩张叙事转入被审视阶段：融资要接受市场定价，能力要接受安全审计，落地要接受民意与法律检验。</description>
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-08.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-07</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-07.html</link>
-      <description>今天的主线不在模型能力，而在责任与筹码：巨头被家长起诉、巨额融资落袋、顶级芯片卡在别人的仓库里，技术领先正在同时变成合规压力和谈判资本。</description>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-07.html</guid>
     </item>
   </channel>
 </rss>
