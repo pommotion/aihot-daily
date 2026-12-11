@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-12-11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>202</em> &middot; No. <em>202</em></span>
+                <span>Friday, December 11, 2026</span>
+                <span>今日 <em>8</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-12-10.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">监管今天走了两条相反的路：英国法院给模型权重松绑，美国国会却在给开源上锁；技术侧则是成本战与风险自评同时升级。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">INDUSTRY</div>
+            <div class="article-headline">英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本</div>
+            <div class="article-source"><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank">The Decoder · 12-10</a></div>
+            <div class="article-body dropcap">英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型既不含完整照片也不含实质性部分。法院同时留了口子：若模型被证明存储了受版权作品，或预装进设备进口，结论可能不同。</div>
+            <div class="article-commentary">权重被认定为非实体物，举证门槛推回原告；利好训练方，但不是豁免。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">美国众议院两项法案拟对开源权重模型实施 KYC 审查并限制权重发布</div>
+                <div class="article-source"><a href="https://twitter.com/superalesha/status/2130956967006908910" target="_blank">Hacker News：AI 热帖 · 12-10</a></div>
+                <div class="article-body">X 用户 Alexey Fateev 梳理称，美国众议院正推进两项针对开源权重 AI 的两党法案：一项要求平台对上传或下载特定开源模型的用户做身份登记，另一项拟在相关机构出具认定后限制美国境内的权重发布，并设有罚款条款。原文另附政治捐款背景，条款细节以立法文本为准。</div>
+                <div class="article-commentary">实名登记会先冻住镜像站和小团队，大厂反而最不受伤。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 拿到第 6 名，与 GPT 6.2 Astra 同分</div>
+                <div class="article-source"><a href="https://x.com/MicrosoftAI/status/2131059553689280603" target="_blank">X：Microsoft AI · 12-10</a></div>
+                <div class="article-body">微软 AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53、排名第 6，与 GPT 6.2 Astra 同分，但每任务成本约为后者 1/10；相比上一代 MAI Code 2 提升 14 分。测试基于 GitHub Copilot CLI 环境完成。</div>
+                <div class="article-commentary">同分同榜只要十分之一价，编码智能体开始拼单位成本，别只盯排名。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">INDUSTRY</div>
+            <div class="article-headline">Anthropic 更新风险报告，把错对齐风险上调为「低」、AI 研发自动化上调为「不确定」</div>
+            <div class="article-source"><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank">Anthropic Newsroom · 12-09</a></div>
+            <div class="article-body dropcap">Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从「很低」上调为「低」，自动 AI 研发风险从「低」上调为「不确定」。官方同时说明了放缓预训练的决定与加固安全的具体措施。</div>
+            <div class="article-commentary">把自家错对齐和研发自动化一起上调，等于承认护栏追不上能力。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PAPER</div>
+                <div class="article-headline col-headline">Anthropic 研究：219 组情景推演下，2028 年底 AECI 或超 300</div>
+                <div class="article-source"><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities" target="_blank">Anthropic Research · 12-09</a></div>
+                <div class="article-body">Anthropic 与经济学家合作，用含研究投入、想法变难、自动化、弱链四个通道的 AI 研发模型推演能力加速能否持续。基于 AECI 指数的 219 组情景显示，到 2028 年底能力增速可能翻倍、AECI 超过 300，对应可完成软件任务时长从约一周升到 10 万年以上；作者同时列出指标口径与跨领域迁移的局限。</div>
+                <div class="article-commentary">最激进一档把任务时长推到十万年，信不信全看那四个通道的假设。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Kimi Work 上线 30+ 办公插件与技能录制，接通飞书、钉钉、Notion 等</div>
+                <div class="article-source"><a href="https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ" target="_blank">公众号：月之暗面 · 12-10</a></div>
+                <div class="article-body">月之暗面宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件查项目进展、梳理客户邮件、准备会前材料。同时上线「技能录制」，把重复操作录成可复用技能。</div>
+                <div class="article-commentary">接插件比自己搭工作流更黏人，先看清授权范围再谈迁移。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型</div>
+                <div class="article-source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank">Google Blog · 12-10</a></div>
+                <div class="article-body">Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是首个采用新命名体系的 Gemini Audio 系列模型。官方给出两者在 Voice Arena、Artificial Analysis 等外部基准上的具体指标与调用入口，便于与前代对比。</div>
+                <div class="article-commentary">转写单独立型号，语音正被当基础设施做；做字幕的可以直接拿来自测。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Claude Duet 结束研究预览，取消等候名单向 Pro 至 Team 订阅者开放</div>
+                <div class="article-source"><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank">Claude 应用发布说明 · 12-09</a></div>
+                <div class="article-body">Anthropic 宣布 Claude Duet 正式结束研究预览、取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，覆盖 iOS、Android、Mac 与网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其它 Claude 产品整合更深，并展示更多执行过程。</div>
+                <div class="article-commentary">主动式智能体开始抢日常入口，先想清楚哪些决定愿意让它替你做。</div>
+            </div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>8</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-12-11</em>
+        </div>
+    </div>
+</body>
+</html>
