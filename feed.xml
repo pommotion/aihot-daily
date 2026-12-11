@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-11</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-11.html</link>
+      <description>监管今天走了两条相反的路：英国法院给模型权重松绑，美国国会却在给开源上锁；技术侧则是成本战与风险自评同时升级。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-11.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-10</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-10.html</link>
@@ -208,13 +215,6 @@
       <description>同一天里，模型更便宜更稳，资本市场却在为估值和算力的政治账买单——AI 正从「叙事扩张」进入「工程兑现、预期收紧」的阶段。</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-09.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-08</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-08.html</link>
-      <description>资本与政治同时收紧，AI 从扩张叙事转入被审视阶段：融资要接受市场定价，能力要接受安全审计，落地要接受民意与法律检验。</description>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-08.html</guid>
     </item>
   </channel>
 </rss>
