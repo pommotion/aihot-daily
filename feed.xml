@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-12</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-12.html</link>
+      <description>今天的主线是一次集中换代：GPT-6.3 Astra 同价三倍用量、原生音视频加持久推理，把前沿模型的比拼从跑分推向单任务成本；而 OpenAI 的营收缺口与 PostHog 的密钥泄露同时提醒，能力强不等于赚钱，先要看住 agent 手里的凭证。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-12.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-11</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-11.html</link>
@@ -208,13 +215,6 @@
       <description>Anthropic 双线出击：新模型登顶评测、IPO 估值逼近 1.5 万亿美元，同一天它的编程工具却把开发者的真实密钥漏进了 GitHub。</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-10.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-09</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-09.html</link>
-      <description>同一天里，模型更便宜更稳，资本市场却在为估值和算力的政治账买单——AI 正从「叙事扩张」进入「工程兑现、预期收紧」的阶段。</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-09.html</guid>
     </item>
   </channel>
 </rss>
