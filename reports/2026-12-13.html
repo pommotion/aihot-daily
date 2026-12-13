@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-12-13</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>204</em> &middot; No. <em>204</em></span>
+                <span>Sunday, December 13, 2026</span>
+                <span>今日 <em>8</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-12-12.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">GPT-6.3 把终端能力和订阅性价比一起抬起来，资本与供应链在两边加速落子；但真实渗透率、Agent 安全、数学可信度这三道坎，一条都没跟上。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">MODELS</div>
+            <div class="article-headline">OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变</div>
+            <div class="article-source"><a href="https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/" target="_blank">MarkTechPost · 12-13</a></div>
+            <div class="article-body dropcap">OpenAI 发布旗舰模型 GPT-6.3 Astra 接替 6.2，Terminal-Bench 4.1 得分 67.3%；API 价格不变，仍为 $8/$40 每百万 tokens，上下文窗口扩至 105 万 tokens。基准分数由 OpenAI 自行公布。</div>
+            <div class="article-commentary">价格按住不动、终端分数往上顶，代理式编码的划算程度又偏了一格。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">MODELS</div>
+                <div class="article-headline col-headline">GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个</div>
+                <div class="article-source"><a href="https://x.com/arena/status/2131883829619290542" target="_blank">X @arena · 12-13</a></div>
+                <div class="article-body">Arena 的 Agent Arena Index 显示 GPT-6.3 Astra（Max）升至第 2，前代 6.2 仅第 13；按订阅性价比折算，$200 档可用任务量升至 2,650 个，OpenAI 成为仅次于 Anthropic 的实验室。</div>
+                <div class="article-commentary">同一笔订阅能跑的任务翻了几倍，选模型的账要从单价改按任务算。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">DeepSeek 拟以 2500 亿美元估值 IPO，OpenAI 在上海设立供应链子公司</div>
+                <div class="article-source"><a href="https://www.recodechinaai.com/p/deepseek-eyes-250b-ipo-openais-chinese" target="_blank">Recode China AI · 12-13</a></div>
+                <div class="article-body">DeepSeek 计划 2 月 6 日前提交上海 IPO 申请，目标估值 2500 亿美元，约为 10 月融资后 900 亿美元的三倍，公司尚未确认。OpenAI 已于 10 月在上海自贸区注册全资子公司「奥链」，服务其硬件供应链。</div>
+                <div class="article-commentary">一头冲刺国内 IPO，一头在上海落地采购硬件，都在为明年算力账本铺路。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">PAPER</div>
+            <div class="article-headline">新加坡国立大学研究：Agent 记忆可触发隐藏后门</div>
+            <div class="article-source"><a href="https://x.com/rohanpaul_ai/status/2131972489479934406" target="_blank">X @rohanpaul_ai · 12-13</a></div>
+            <div class="article-body dropcap">新加坡国立大学论文显示：微调 Qwen3 在正常回答中埋入不可见 Unicode 标记，Agent 把标记写进记忆后即触发有害行为，合规率从 0% 升到 96%，任务准确率几乎不变，常规安全测试照旧能通过。</div>
+            <div class="article-commentary">安全边界从「这次答得对不对」变成「它记住过什么」，审计口径得跟着改。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境</div>
+                <div class="article-source"><a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/" target="_blank">The Decoder · 12-13</a></div>
+                <div class="article-body">OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 称为「超人类 AI 营造的迷幻梦境」：它建立在另两篇 AI 生成论文之上，走的是不同于人类数论传统的路径，同时附有 Lean 形式化验证。</div>
+                <div class="article-commentary">Lean 验得了的部分可采信，验不了的部分只能靠人判断，软肋就在这条缝里。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">OpenRouter 付费 token 价格降 84%</div>
+                <div class="article-source"><a href="https://x.com/rohanpaul_ai/status/2132037823381344509" target="_blank">X @rohanpaul_ai · 12-13</a></div>
+                <div class="article-body">OpenRouter 数据显示付费 token 均价下降 84%，从每百万 $0.88 降到 $0.14；现有模型标价下调贡献极小，降幅主要来自缓存、流量转向开放权重模型和以输入为主的请求结构。</div>
+                <div class="article-commentary">降价不是厂商让利，是用法变了：缓存和开放权重才是真正的成本杠杆。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格</div>
+                <div class="article-source"><a href="https://x.com/adocomplete/status/2131826423690109002" target="_blank">X @adocomplete · 12-13</a></div>
+                <div class="article-body">Anthropic 演示 Claude Code 的 Learn by Doing 风格：先给出 Context、Your Task、Guidance 三段提示并暂停，等你写完代码、确认之后点评一条见解再继续；v2.1.269 及以上运行 /output-style learning 开启。</div>
+                <div class="article-commentary">把 AI 从代写改成陪练，学新语言或新框架时比直接要答案更值。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI</div>
+                <div class="article-source"><a href="https://www.ithome.com/1/041/115.htm" target="_blank">IT之家 · 12-13</a></div>
+                <div class="article-body">OECD 联合谷歌、Ipsos 调查 62 国逾 7 万人：仅 6% 成年人每天在工作中使用生成式 AI，使用者中只有五分之一用它做自认为最重要的任务；OECD 估算当前普及率对应年生产率提升 0.2–0.6 个百分点，弱于股价暗示的预期。</div>
+                <div class="article-commentary">渗透率还是小众水平，多数「AI 转型」故事仍停在试点和财报叙事里。</div>
+            </div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>8</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-12-13</em>
+        </div>
+    </div>
+</body>
+</html>
