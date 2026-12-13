@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-13</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-13.html</link>
+      <description>GPT-6.3 把终端能力和订阅性价比一起抬起来，资本与供应链在两边加速落子；但真实渗透率、Agent 安全、数学可信度这三道坎，一条都没跟上。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-13.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-12</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-12.html</link>
@@ -208,13 +215,6 @@
       <description>资本与算力同时加码：Anthropic 一边把 IPO 估值抬向 1.5 万亿，一边签下百亿美元级不可撤销算力合同；另一头是闭源模型冲榜、开源模型抢开发者——两条线抢的是同一个位置：谁定义下一轮智能体的入口。</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-11.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-10</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-10.html</link>
-      <description>Anthropic 双线出击：新模型登顶评测、IPO 估值逼近 1.5 万亿美元，同一天它的编程工具却把开发者的真实密钥漏进了 GitHub。</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-10.html</guid>
     </item>
   </channel>
 </rss>
