@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-14</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-14.html</link>
+      <description>今天四条新闻有个共同的潜台词：模型本身的边际提升越来越小，真正在重新分配优势的，是数据从哪来、算力在哪、以及工作流把哪一步交出去。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-14.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-13</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-13.html</link>
@@ -208,13 +215,6 @@
       <description>今天的基调很直白：钱在抢跑，治理在追责，而真正能落地的新东西全挤在成本和延迟上。</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-12.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-11</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-11.html</link>
-      <description>资本与算力同时加码：Anthropic 一边把 IPO 估值抬向 1.5 万亿，一边签下百亿美元级不可撤销算力合同；另一头是闭源模型冲榜、开源模型抢开发者——两条线抢的是同一个位置：谁定义下一轮智能体的入口。</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-11.html</guid>
     </item>
   </channel>
 </rss>
