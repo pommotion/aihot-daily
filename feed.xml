@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-15</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-15.html</link>
+      <description>今天的新闻主线是入口重排：OpenAI 用 Skydive 把语音变成电脑操作界面并合并 Chat 与 Work，Google 把 Gemini 智能体铺向多端；另一边，Anthropic 的两份报告提醒，生产率已经在涨，岗位和工资还没动。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-15.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-14</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-14.html</link>
@@ -208,13 +215,6 @@
       <description>巨头权力位次重排：英伟达换帅、谷歌开新模型、国产算力第一次被量化。</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-13.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-12</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-12.html</link>
-      <description>今天的基调很直白：钱在抢跑，治理在追责，而真正能落地的新东西全挤在成本和延迟上。</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-12.html</guid>
     </item>
   </channel>
 </rss>
