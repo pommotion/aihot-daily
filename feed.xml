@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-16</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-16.html</link>
+      <description>今天的 AI 日报主线是攻防提速：Nvidia 暂停部分对华 AI 芯片出货，OpenAI 与 Wiz 各自拿出 AI 智能体把漏洞利用压到小时级的实证；另一头 Google 一口气发了决策模型 Gemini Decision 2 和音乐模型 Lyria 4，模型开始往专精赛道分叉。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-16.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-15</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-15.html</link>
@@ -208,13 +215,6 @@
       <description>黄仁勋离任的余震还在扩散，AI 行业正从信仰驱动转向风险定价。</description>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-15.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-13</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-13.html</link>
-      <description>巨头权力位次重排：英伟达换帅、谷歌开新模型、国产算力第一次被量化。</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-13.html</guid>
     </item>
   </channel>
 </rss>
