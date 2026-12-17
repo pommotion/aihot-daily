@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-17</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-17.html</link>
+      <description>监管与安全在今天同时收紧：四州总检察长把前沿模型的训练与发布直接推上法庭，芯片走私与破解马赛克的实测则提醒「能力越强、边界越模糊」；产品侧 Gemini 全双工与 Meta Muse Video 2 把实时音视频推到新水位。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-17.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-16</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-16.html</link>
@@ -208,13 +215,6 @@
       <description>AI 的账本今天被翻上台面：IMF 量出万亿级循环融资，同一天国产模型把 Agent 实战排名和调用成本一起压了下来。</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-16.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-15</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-15.html</link>
-      <description>黄仁勋离任的余震还在扩散，AI 行业正从信仰驱动转向风险定价。</description>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-15.html</guid>
     </item>
   </channel>
 </rss>
