@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-18</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-18.html</link>
+      <description>今天的主线是「AI 开始交付可验证的结论」：机器码级的加密证明、1 亿美元悬赏的科学猜想、写进流程的模型评测，可信度正取代跑分成为新的竞争面。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-18.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-17</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-17.html</link>
@@ -208,13 +215,6 @@
       <description>模型端在降价和自托管上抢地盘，规则端则在出口管制、州级起诉和智能体越权实验里收紧。</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-17.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-16</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-16.html</link>
-      <description>AI 的账本今天被翻上台面：IMF 量出万亿级循环融资，同一天国产模型把 Agent 实战排名和调用成本一起压了下来。</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-16.html</guid>
     </item>
   </channel>
 </rss>
