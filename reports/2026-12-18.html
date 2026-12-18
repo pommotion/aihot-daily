@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY · 2026-12-18</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Playfair+Display:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'EB Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            background: #e8e0d0; color: #1a1a1a; line-height: 1.6; padding: 2rem 1rem;
+        }
+        .newspaper {
+            max-width: 860px; margin: 0 auto; background: #f5f0e6;
+            box-shadow: 0 0 60px rgba(0,0,0,0.08); padding: 3rem 3.5rem;
+        }
+        .masthead {
+            text-align: center; padding-bottom: 1.5rem;
+            border-bottom: 4px double #2a2a2a; margin-bottom: 0.5rem;
+        }
+        .masthead-topline {
+            font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+            color: #6b6358; margin-bottom: 10px;
+        }
+        .masthead-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 64px; font-weight: 900; color: #1a1a1a;
+            letter-spacing: 18px; text-indent: 18px; line-height: 1;
+        }
+        .masthead-subtitle {
+            font-size: 11px; color: #6b6358; letter-spacing: 6px;
+            text-transform: uppercase; margin-top: 8px;
+        }
+        .masthead-info {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px;
+            text-transform: uppercase; margin-top: 1rem; padding-top: 0.8rem;
+            border-top: 1px solid #c4b99a;
+        }
+        .masthead-info em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        .nav-bar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.8rem 0; font-size: 11px; letter-spacing: 2px;
+            text-transform: uppercase; color: #6b6358;
+            border-bottom: 1px solid #c4b99a; margin-bottom: 1.5rem;
+        }
+        .nav-bar a { color: #8b1a1a; text-decoration: none; transition: color 0.2s; }
+        .nav-bar a:hover { color: #1a1a1a; }
+        .lead-section {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 2px solid #2a2a2a;
+        }
+        .lead-label {
+            display: inline-block; font-family: 'Playfair Display', Georgia, serif;
+            font-size: 10px; letter-spacing: 4px; color: #f5f0e6;
+            background: #8b1a1a; padding: 3px 10px; margin-bottom: 12px;
+        }
+        .lead-text { font-size: 20px; font-style: italic; line-height: 1.5; color: #1a1a1a; }
+        .article-category {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 9px; letter-spacing: 3px; color: #8b1a1a; margin-bottom: 4px;
+        }
+        .article-headline {
+            font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+            font-weight: 900; color: #1a1a1a; line-height: 1.2; margin-bottom: 6px;
+        }
+        .article-source {
+            font-size: 11px; font-style: italic; color: #6b6358; margin-bottom: 10px;
+        }
+        .article-source a {
+            color: #6b6358; text-decoration: none; border-bottom: 1px dotted #c4b99a;
+        }
+        .article-source a:hover { color: #8b1a1a; }
+        .article-body {
+            font-size: 15px; line-height: 1.7; text-align: justify; margin-bottom: 12px;
+        }
+        .article-commentary {
+            font-size: 13.5px; font-style: italic; color: #4a4238;
+            border-top: 1px dashed #c4b99a; padding-top: 10px; line-height: 1.5;
+        }
+        .article-commentary::before { content: '\2726 '; color: #8b1a1a; }
+        .full-width {
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .full-width .article-headline { font-size: 30px; }
+        .dropcap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 52px; font-weight: 900; float: left;
+            line-height: 0.8; margin: 4px 8px 0 0; color: #8b1a1a;
+        }
+        .two-col {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+            margin-bottom: 2rem; padding-bottom: 1.5rem;
+            border-bottom: 1px solid #c4b99a;
+        }
+        .two-col .col { padding: 0 1.5rem; }
+        .two-col .col:first-child {
+            padding-left: 0; border-right: 1px solid #c4b99a;
+        }
+        .two-col .col:last-child { padding-right: 0; }
+        .col-headline { font-size: 19px; }
+        .section-sep {
+            text-align: center; font-size: 14px; color: #c4b99a;
+            letter-spacing: 8px; margin: 1rem 0 2rem;
+        }
+        .colophon {
+            margin-top: 2rem; padding: 1.5rem 2rem; background: #eae3d4;
+            border-top: 3px double #2a2a2a; text-align: center;
+            font-size: 10px; color: #6b6358; letter-spacing: 2px; line-height: 1.8;
+        }
+        .colophon em { color: #8b1a1a; font-style: normal; font-weight: 700; }
+        @media (max-width: 640px) {
+            .newspaper { padding: 1.5rem; }
+            .masthead-title { font-size: 36px; letter-spacing: 8px; text-indent: 8px; }
+            .two-col { grid-template-columns: 1fr; }
+            .two-col .col:first-child {
+                border-right: none; border-bottom: 1px solid #c4b99a;
+                padding-bottom: 1.5rem; margin-bottom: 1.5rem;
+            }
+            .two-col .col { padding: 0; }
+            .full-width .article-headline { font-size: 22px; }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="newspaper">
+        <div class="masthead">
+            <div class="masthead-topline">An Independent Publication &middot; Est. 2026</div>
+            <div class="masthead-title">AI DAILY</div>
+            <div class="masthead-subtitle">aihot 精选 × remio 签发</div>
+            <div class="masthead-info">
+                <span>Vol. <em>210</em> &middot; No. <em>210</em></span>
+                <span>Friday, December 18, 2026</span>
+                <span>今日 <em>8</em> 条精选</span>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <a href="/reports/2026-12-17.html">&larr; 前一日</a>
+            <a href="/">返回首页</a>
+            <span></span>
+        </div>
+        <div class="lead-section">
+            <div class="lead-label">LEAD</div>
+            <div class="lead-text">今天的主线是「AI 开始交付可验证的结论」：机器码级的加密证明、1 亿美元悬赏的科学猜想、写进流程的模型评测，可信度正取代跑分成为新的竞争面。</div>
+        </div>
+        <div class="full-width">
+            <div class="article-category">MODELS</div>
+            <div class="article-headline">Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源</div>
+            <div class="article-source"><a href="https://mistral.ai/news/mistral-5/" target="_blank">Mistral AI · 2026-12-17</a></div>
+            <div class="article-body dropcap">Mistral 公布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数、仅 7B 激活，单张 NVIDIA Hopper GPU 即可运行；Flash 为 422B 参数、24B 激活，AA Intelligence Index 得分 40.4，直接对标 DeepSeek、GLM、Qwen 的最新旗舰。</div>
+            <div class="article-commentary">7B 激活就能跑单卡 Hopper，开源阵营第一次把旗舰能力压到与大厂同级的硬件门槛下。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PAPER</div>
+                <div class="article-headline col-headline">Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证</div>
+                <div class="article-source"><a href="https://x.com/rohanpaul_ai/status/2133782186000310464" target="_blank">X：Rohan Paul · 2026-12-18</a></div>
+                <div class="article-body">Google DeepMind 发布论文，用 AlphaProof Code 在机器码层面数学证明 Signal 的加密有效——只有发送方和接收方能读取消息，即便攻击者控制了网络与 Signal 服务器。验证对象是编译后的二进制代码，而非源码注释或人工审计结论。</div>
+                <div class="article-commentary">形式化验证从论文演示走进真实生产代码，安全审计的工作方式会先被改写。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">PAPER</div>
+                <div class="article-headline col-headline">Anthropic 发布 Claude Conjectures：智能体产出数百条生物学猜想并开放目录</div>
+                <div class="article-source"><a href="https://www.anthropic.com/conjectures" target="_blank">Anthropic Newsroom · 2026-12-16</a></div>
+                <div class="article-body">Anthropic 分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，精选数百条猜想连同实验证据开放成公开目录，并配套最高 1 亿美元资助与 Claude credits，供科学家独立验证。</div>
+                <div class="article-commentary">1 亿美元买的是验证而非猜想：AI 提假设、人做实验的分工，如今写进了预算。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="full-width">
+            <div class="article-category">MODELS</div>
+            <div class="article-headline">Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用</div>
+            <div class="article-source"><a href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank">Meta AI Research · 2026-12-17</a></div>
+            <div class="article-body dropcap">Meta 推出语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅实时对话，已接入 Muse 本身，并通过 Meta Model API、LiveKit 与 Pipecat 向开发者开放。官方同时给出其在 AA Speech-to-Speech Index 等基准上的成绩、每小时成本对比与委托定制机制。</div>
+            <div class="article-commentary">语音不再是外挂补丁，Meta 把它塞进智能体主干；做语音产品的该重算成本结构了。</div>
+        </div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Claude Sheets 正式全量开放，新增连接刷新与动态场景功能</div>
+                <div class="article-source"><a href="https://claude.com/changelog/claude-sheets-is-generally-available" target="_blank">Claude 发布说明 · 2026-12-17</a></div>
+                <div class="article-body">Anthropic 宣布 Claude Sheets 正式开放（GA），面向包含 Free 在内的全部计划。在聊天里让 Claude 生成追踪表、预算或模型，就能拿到带标签页和公式的表格，团队可与 Claude 继续协同编辑；此次还补齐连接器刷新、动态滑块与透视表等能力。</div>
+                <div class="article-commentary">表格从产品变成模型的一项能力，Free 也能用，意味着传统表格工具的地基在被抽走。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">INDUSTRY</div>
+                <div class="article-headline col-headline">美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证</div>
+                <div class="article-source"><a href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/" target="_blank">TechCrunch · 2026-12-17</a></div>
+                <div class="article-body">参议院银行委员会两党领导人致信，要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就先进 AI 芯片被走私流入中国的指控作证；若拒绝出席，将发出传票强制到庭。</div>
+                <div class="article-commentary">两党同推、一月开庭，芯片合规被拉上公开政治台面，长周期采购得预留缓冲。</div>
+            </div>
+        </div>
+
+        <div class="section-sep">&#8212; &#10026; &#8212;</div>
+
+        <div class="two-col">
+            <div class="col">
+                <div class="article-category">PRODUCTS</div>
+                <div class="article-headline col-headline">Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用</div>
+                <div class="article-source"><a href="https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno" target="_blank">Suno Blog · 2026-12-17</a></div>
+                <div class="article-body">Suno 推出新创作方式 Spin：可从预设情绪、流派或自己已有作品出发，实时更换人声、节奏、歌词，像加配料一样叠加流派与乐器并调强度，生成下一版歌曲。已在 iOS 与 Android 上线，各套餐每月含独立 Spin 配额，与歌曲 credits 分开计算。</div>
+                <div class="article-commentary">配额与 credits 分开算，改歌变成可反复试的低成本动作，编曲试错门槛骤降。</div>
+            </div>
+            <div class="col">
+                <div class="article-category">TIPS</div>
+                <div class="article-headline col-headline">卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流</div>
+                <div class="article-source"><a href="https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ" target="_blank">数字生命卡兹克 · 2026-12-18</a></div>
+                <div class="article-body">作者完整复盘用 GPT-6.3 Astra 加 Blender 复原圆明园的工作流，相关视频此前在单个视频号拿到近千万播放并登微博热搜第一。文中给出两段可直接复用的 Prompt，并记录实例化把 Blender 采样内存从 33GB 压到 2GB、模块化工程、自动化性能检查、先糙后精渲染与渲染农场等实战经验，同时声明考据功劳主要归圆明园研究者。</div>
+                <div class="article-commentary">33GB 降到 2GB 这一条比 Prompt 更值钱，想跑重流程的人先读性能那一段。</div>
+            </div>
+        </div>
+
+        <div class="colophon">
+            今日精选 <em>8</em> 条 &middot; 数据源 <em>aihot.virxact.com</em> &middot; 由 <em>remio agent</em> 生成 &middot; <em>2026-12-18</em>
+        </div>
+    </div>
+</body>
+</html>
