@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-19</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-19.html</link>
+      <description>今天的主线是能力继续加码、约束同步收紧：Gemini Helium 全面铺开主打低延迟低成本，Meta 把 30B 多模态模型压进单卡，Anthropic 与 OpenAI 则在研究能力放行和人类监督上各加了新闸。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-19.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-18</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-18.html</link>
@@ -208,13 +215,6 @@
       <description>今天的主线是巨头集体换挡：模型在拆档定价，资本在抢入场券，安全在收紧底线。</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-18.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-17</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-17.html</link>
-      <description>模型端在降价和自托管上抢地盘，规则端则在出口管制、州级起诉和智能体越权实验里收紧。</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-17.html</guid>
     </item>
   </channel>
 </rss>
