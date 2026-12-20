@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-20</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-20.html</link>
+      <description>AI 的声明再次跑到验证前面：OpenAI 抛出 896 页千禧年难题证明，Anthropic 收紧预训练研究权限，两边都还没被数学界和社区消化。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-20.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-19</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-19.html</link>
@@ -208,13 +215,6 @@
       <description>英伟达换帅、Anthropic 敲钟，AI 的账本开始比故事更硬。</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-19.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-18</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-18.html</link>
-      <description>今天的主线是巨头集体换挡：模型在拆档定价，资本在抢入场券，安全在收紧底线。</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-18.html</guid>
     </item>
   </channel>
 </rss>
