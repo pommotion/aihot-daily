@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-21</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-21.html</link>
+      <description>DeepSeek 向普通用户收钱、ChatGPT 广告主 8 个月涨 300 倍、Anthropic 给预训练研究砌墙——AI 的免费午餐正在结束，全面进入算账时代。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-21.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-20</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-20.html</link>
@@ -208,13 +215,6 @@
       <description>上市定价与出口管制同一天落地，AI 的两本账同时翻开。</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-20.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-19</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-19.html</link>
-      <description>英伟达换帅、Anthropic 敲钟，AI 的账本开始比故事更硬。</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-19.html</guid>
     </item>
   </channel>
 </rss>
