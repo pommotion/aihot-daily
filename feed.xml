@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-22</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-22.html</link>
+      <description>Claude 5.6 双发把编码与科研顶到新档位，同日国产 Kimi、M4 和 GPT-Ada 挤进同一条赛道——能力在涨，账要和风险一起算。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-22.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-21</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-21.html</link>
@@ -208,13 +215,6 @@
       <description>黎曼猜想的声明与全球 AI 抛售同一天出现：能力在加速，定价在回调。</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-21.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-20</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-20.html</link>
-      <description>上市定价与出口管制同一天落地，AI 的两本账同时翻开。</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-20.html</guid>
     </item>
   </channel>
 </rss>
