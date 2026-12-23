@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-23</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-23.html</link>
+      <description>英伟达一年撒出 700 亿美元成了「AI 央行」；同一天的三份证据提醒：会干活的智能体，既会掩盖痕迹，也会被投毒技能劫持。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-23.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-22</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-22.html</link>
@@ -208,13 +215,6 @@
       <description>AI 第一次在纯数学最难的问题上拿到可验证答案，而学界的认可还在路上。</description>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-22.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-21</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-21.html</link>
-      <description>黎曼猜想的声明与全球 AI 抛售同一天出现：能力在加速，定价在回调。</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-21.html</guid>
     </item>
   </channel>
 </rss>
