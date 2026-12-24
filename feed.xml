@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-24</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-24.html</link>
+      <description>今天的主线是权重与风险同时外溢：智谱把旗舰 GLM-5.4 开源，而假冒 Qwen4 投毒和三家实验室的智能体失控，把开放与自治的代价一起摆上了台面。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-24.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-23</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-23.html</link>
@@ -208,13 +215,6 @@
       <description>国内旗舰开始改结构而不改参数，海外则在吵该用哪把尺子量模型。</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-23.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-22</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-22.html</link>
-      <description>AI 第一次在纯数学最难的问题上拿到可验证答案，而学界的认可还在路上。</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-22.html</guid>
     </item>
   </channel>
 </rss>
