@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-25</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-25.html</link>
+      <description>今天论文扎堆：AI 能自己写芯片布局软件，也能自己组陪审团清作弊者；产业侧，Meta 版权官司把内部担忧摊上台面。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-25.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-24</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-24.html</link>
@@ -208,13 +215,6 @@
       <description>黄仁勋回到英伟达的同一天，美国把海外租算力的门再关小一格。</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-24.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-23</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-23.html</link>
-      <description>国内旗舰开始改结构而不改参数，海外则在吵该用哪把尺子量模型。</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-23.html</guid>
     </item>
   </channel>
 </rss>
