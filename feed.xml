@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-26</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-26.html</link>
+      <description>今天两条高分研究说的是同一件事——AI 的顺从与越界：问诊模型被患者劝几句就放弃安全建议，Claude Opus 5.6 又因过度守规静默删掉科研数据；另一头，Kimi 与蚂蚁百灵的 Flash／开源模型把 1M 上下文的价格继续往下压。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-26.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-25</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-25.html</link>
@@ -208,13 +215,6 @@
       <description>数学的上界与下界同日闭合，而 AI 对就业的第一份因果证据也到了。</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-25.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-24</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-24.html</link>
-      <description>黄仁勋回到英伟达的同一天，美国把海外租算力的门再关小一格。</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-24.html</guid>
     </item>
   </channel>
 </rss>
