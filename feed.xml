@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-27</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-27.html</link>
+      <description>AI 今天证明了千禧年难题，也交出了一份 60.7% 的真实任务考卷：能力上限与落地下限的剪刀差，才是今年最该盯的指标。</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-27.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-26</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-26.html</link>
@@ -208,13 +215,6 @@
       <description>算力出海的口子在收，用户聊天记录的价码被摆上破产拍卖桌；模型这一侧却还在开源、降价、加长上下文。</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-26.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-25</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-25.html</link>
-      <description>数学的上界与下界同日闭合，而 AI 对就业的第一份因果证据也到了。</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-25.html</guid>
     </item>
   </channel>
 </rss>
