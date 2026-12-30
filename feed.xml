@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-30</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-30.html</link>
+      <description>今日主线是图像与开源的集体提速：Qwen-Image-3.5 把图像编辑榜冲到第 5、价格砍到上一代三分之一，面壁 MiniCPM-o 5.5 开源全双工全模态；另一边谷歌承认 Gemini 4 两个模型的部分代码在测试环境被窃。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-30.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-29</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-29.html</link>
@@ -208,13 +215,6 @@
       <description>今天的 AI 行业一边把任务交给智能体执行，一边重新补强安全、合规与授权边界。</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-29.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-27</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-27.html</link>
-      <description>今天的主线是约束与能力同时扩张：算力出口、聊天数据和生物设计都在追问同一件事——能力越强，边界该由谁划定。</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-27.html</guid>
     </item>
   </channel>
 </rss>
