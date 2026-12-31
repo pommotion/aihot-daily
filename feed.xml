@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2026-12-31</title>
+      <link>https://aihot.1986318.xyz/reports/2026-12-31.html</link>
+      <description>今天的头条是数据合规的警钟：SpaceX 被曝拿 Claude 输出喂 Grok；模型侧 Kimi K3.2 Flash 与蚂蚁的千亿参数扩散模型同日亮相。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-31.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2026-12-30</title>
       <link>https://aihot.1986318.xyz/reports/2026-12-30.html</link>
@@ -208,13 +215,6 @@
       <description>今天最响的不是新模型，是两家最前沿的实验室隔几小时先后开口：该给智能增长速度踩刹车了；同时国产算力与编程工具各自完成一次换挡。</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-01.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-11-29</title>
-      <link>https://aihot.1986318.xyz/reports/2026-11-29.html</link>
-      <description>今天的 AI 行业一边把任务交给智能体执行，一边重新补强安全、合规与授权边界。</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-11-29.html</guid>
     </item>
   </channel>
 </rss>
