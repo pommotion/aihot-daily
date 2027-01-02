@@ -5,7 +5,14 @@
     <link>https://aihot.1986318.xyz</link>
     <description>每日 AI 行业日报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI DAILY · 2027-01-02</title>
+      <link>https://aihot.1986318.xyz/reports/2027-01-02.html</link>
+      <description>今天的主线是规则重写：中国拟让开源开发者免于赔偿责任，欧盟要让创作者对 AI 训练数据有议价权；另一边 Grok 5 把内测扩到 1 万人、拿下 3D 编程盲测第一，AI 越强律师反倒越忙。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2027-01-02.html</guid>
+    </item>
     <item>
       <title>AI DAILY · 2027-01-01</title>
       <link>https://aihot.1986318.xyz/reports/2027-01-01.html</link>
@@ -208,13 +215,6 @@
       <description>今天的基调是信任赤字——密码学根基、Agent 行为边界、模型可监控性三处同时亮红灯，而产品端仍在加速放开能力。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-03.html</guid>
-    </item>
-    <item>
-      <title>AI DAILY · 2026-12-02</title>
-      <link>https://aihot.1986318.xyz/reports/2026-12-02.html</link>
-      <description>今天两条主线：钱——OpenAI 烧钱预测上调 80%；硬实力——Amazon Ergo 一天内被 vLLM 与 SGLang 双栈接住，开放权重追到闭源中档。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aihot.1986318.xyz/reports/2026-12-02.html</guid>
     </item>
   </channel>
 </rss>
